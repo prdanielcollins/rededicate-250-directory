@@ -1,0 +1,290 @@
+{
+ "1 Mountain View Rd, Lynchburg, VA 24502": {
+  "lat": 37.36065,
+  "lng": -79.17303,
+  "precision": "address",
+  "query": "1 Mountain View Rd, Lynchburg, VA 24502"
+ },
+ "1 Observatory Circle NW, Washington, DC 20008": {
+  "lat": 38.92301,
+  "lng": -77.06548,
+  "precision": "address",
+  "query": "1 Observatory Circle NW, Washington, DC 20008"
+ },
+ "1000 Regent University Dr, Virginia Beach, VA 23464": {
+  "lat": 36.79935,
+  "lng": -76.19222,
+  "precision": "address",
+  "query": "1000 Regent University Dr, Virginia Beach, VA 23464"
+ },
+ "102 S Tejon St Ste 1100, Colorado Springs, CO 80903": {
+  "lat": 38.83215,
+  "lng": -104.82404,
+  "precision": "street",
+  "query": "102 S Tejon St, Colorado Springs, CO 80903"
+ },
+ "104 Hart Senate Office Building, Washington, DC 20510": {
+  "lat": 38.89285,
+  "lng": -77.00417,
+  "precision": "address",
+  "query": "Hart Senate Office Building, Washington, DC 20510"
+ },
+ "1053 7th St SE, Washington, DC 20003": {
+  "lat": 38.87795,
+  "lng": -76.99629,
+  "precision": "address",
+  "query": "1053 7th St SE, Washington, DC 20003"
+ },
+ "117 Kings Ln, West Monroe, LA 71292": {
+  "lat": 32.49675,
+  "lng": -92.15916,
+  "precision": "address",
+  "query": "117 Kings Ln, West Monroe, LA 71292"
+ },
+ "1234 Martin St Ste 300, Nashville, TN 37203 (label)": {
+  "lat": 36.14124,
+  "lng": -86.76932,
+  "precision": "street",
+  "query": "1234 Martin St, Nashville, TN 37203"
+ },
+ "1234 Martin St Ste 300, Nashville, TN 37203 (label; based out of Los Angeles, CA)": {
+  "lat": 36.14124,
+  "lng": -86.76932,
+  "precision": "street",
+  "query": "1234 Martin St, Nashville, TN 37203"
+ },
+ "13660 Stansbury, Detroit, MI 48227": {
+  "lat": 42.38714,
+  "lng": -83.18139,
+  "precision": "address",
+  "query": "13660 Stansbury, Detroit, MI 48227"
+ },
+ "1400 Defense Pentagon, Washington, DC 20301": {
+  "lat": 38.87089,
+  "lng": -77.0547,
+  "precision": "address",
+  "query": "The Pentagon, Arlington, VA 22202"
+ },
+ "14100 SW 144th Ave, Miami, FL 33186": {
+  "lat": 25.63567,
+  "lng": -80.42779,
+  "precision": "address",
+  "query": "14100 SW 144th Ave, Miami, FL 33186"
+ },
+ "1411 Parsons Ave SE, Washington Navy Yard, DC 20374": {
+  "lat": 38.87343,
+  "lng": -76.99415,
+  "precision": "address",
+  "query": "1411 Parsons Ave SE, Washington Navy Yard, DC 20374"
+ },
+ "1500 Tysons McLean Dr, McLean, VA 22102": {
+  "lat": 38.9339,
+  "lng": -77.20316,
+  "precision": "address",
+  "query": "1500 Tysons McLean Dr, McLean, VA 22102"
+ },
+ "1600 Pennsylvania Avenue, Washington, DC 20500": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precision": "address",
+  "query": "1600 Pennsylvania Avenue, Washington, DC 20500"
+ },
+ "1707 San Jacinto, Dallas, TX 75201": {
+  "lat": 32.78516,
+  "lng": -96.80037,
+  "precision": "address",
+  "query": "1707 San Jacinto, Dallas, TX 75201"
+ },
+ "1971 University Blvd, Lynchburg, VA 24515": {
+  "lat": 37.35395,
+  "lng": -79.15315,
+  "precision": "address",
+  "query": "1971 University Blvd, Lynchburg, VA 24515"
+ },
+ "2 West 70th St, New York, NY 10023": {
+  "lat": 40.77497,
+  "lng": -73.97729,
+  "precision": "address",
+  "query": "2 West 70th St, New York, NY 10023"
+ },
+ "21 1st Ave SW, Rochester, MN 55902": {
+  "lat": 44.02322,
+  "lng": -92.46461,
+  "precision": "address",
+  "query": "21 1st Ave SW, Rochester, MN 55902"
+ },
+ "2201 C St NW, Washington, DC 20520": {
+  "lat": 38.8945,
+  "lng": -77.04847,
+  "precision": "address",
+  "query": "2201 C St NW, Washington, DC 20520"
+ },
+ "2201 C St NW, Washington, DC, 20520": {
+  "lat": 38.8945,
+  "lng": -77.04847,
+  "precision": "address",
+  "query": "2201 C St NW, Washington, DC, 20520"
+ },
+ "256 McGuire Ave, Washington, DC 20032": {
+  "lat": 38.83035,
+  "lng": -77.01867,
+  "precision": "address",
+  "query": "256 McGuire Ave, Washington, DC 20032"
+ },
+ "3001 McEver Rd, Gainesville, GA 30504": {
+  "lat": 34.27234,
+  "lng": -83.8838,
+  "precision": "address",
+  "query": "3001 McEver Rd, Gainesville, GA 30504"
+ },
+ "33 E College St, Hillsdale, MI 49242": {
+  "lat": 41.9315,
+  "lng": -84.63501,
+  "precision": "address",
+  "query": "33 E College St, Hillsdale, MI 49242"
+ },
+ "3300 W Camelback Rd, Phoenix, AZ 85017": {
+  "lat": 33.51015,
+  "lng": -112.12892,
+  "precision": "address",
+  "query": "3300 W Camelback Rd, Phoenix, AZ 85017"
+ },
+ "34570 Monte Vista Dr, Wildomar, CA 92595": {
+  "lat": 33.61836,
+  "lng": -117.26468,
+  "precision": "address",
+  "query": "34570 Monte Vista Dr, Wildomar, CA 92595"
+ },
+ "400 4th St SW, Washington, DC 20024": {
+  "lat": 38.8838,
+  "lng": -77.01745,
+  "precision": "address",
+  "query": "400 4th St SW, Washington, DC 20024"
+ },
+ "401 Stageline Dr, McGregor, TX 76657": {
+  "lat": 31.4367,
+  "lng": -97.40809,
+  "precision": "city",
+  "query": "McGregor, TX 76657"
+ },
+ "488 Madison Ave 3rd Floor, New York, NY 10022": {
+  "lat": 40.75891,
+  "lng": -73.97528,
+  "precision": "street",
+  "query": "488 Madison Ave, New York, NY 10022"
+ },
+ "50 F St NW Ste 530, Washington, DC 20001": {
+  "lat": 38.89718,
+  "lng": -77.01018,
+  "precision": "street",
+  "query": "50 F St NW, Washington, DC 20001"
+ },
+ "505 E McCormick Rd, Apopka, FL 32703": {
+  "lat": 28.67328,
+  "lng": -81.51165,
+  "precision": "city",
+  "query": "Apopka, FL 32703"
+ },
+ "521 Cannon House Office Building, 27 Independence Ave SE, Washington, DC 20003": {
+  "lat": 38.88626,
+  "lng": -77.0063,
+  "precision": "street",
+  "query": "27 Independence Ave SE, Washington, DC 20003"
+ },
+ "641 Lexington Ave 15th Floor, New York, NY 10022": {
+  "lat": 40.75888,
+  "lng": -73.96964,
+  "precision": "street",
+  "query": "641 Lexington Ave, New York, NY 10022"
+ },
+ "650 Battlefield Pkwy SE, Leesburg, VA 20175": {
+  "lat": 39.08885,
+  "lng": -77.55187,
+  "precision": "address",
+  "query": "650 Battlefield Pkwy SE, Leesburg, VA 20175"
+ },
+ "6555 44th St, Sacramento, CA 95823": {
+  "lat": 38.5066,
+  "lng": -121.4553,
+  "precision": "address",
+  "query": "6555 44th St, Sacramento, CA 95823"
+ },
+ "6801 W Park Blvd, Plano, TX 75093": {
+  "lat": 33.02852,
+  "lng": -96.84694,
+  "precision": "address",
+  "query": "6801 W Park Blvd, Plano, TX 75093"
+ },
+ "7007 W Happy Valley Rd, Peoria, AZ 85383": {
+  "lat": 33.71032,
+  "lng": -112.2088,
+  "precision": "address",
+  "query": "7007 W Happy Valley Rd, Peoria, AZ 85383"
+ },
+ "801 Bamboo Rd, Boone, NC 28607": {
+  "lat": 36.18975,
+  "lng": -81.63043,
+  "precision": "address",
+  "query": "801 Bamboo Rd, Boone, NC 28607"
+ },
+ "9336 Civic Center Dr, Beverly Hills, CA 90210": {
+  "lat": 34.07447,
+  "lng": -118.39768,
+  "precision": "address",
+  "query": "9336 Civic Center Dr, Beverly Hills, CA 90210"
+ },
+ "977 Centerville Tpke, Virginia Beach, VA 23463": {
+  "lat": 36.8009,
+  "lng": -76.19094,
+  "precision": "address",
+  "query": "977 Centerville Tpke, Virginia Beach, VA 23463"
+ },
+ "Atlanta, GA (residence)": {
+  "lat": 33.75447,
+  "lng": -84.38982,
+  "precision": "city",
+  "query": "Atlanta, GA"
+ },
+ "Dallas, TX (residence)": {
+  "lat": 32.77627,
+  "lng": -96.79686,
+  "precision": "city",
+  "query": "Dallas, TX"
+ },
+ "Franklin, TN (residence)": {
+  "lat": 35.92521,
+  "lng": -86.86894,
+  "precision": "city",
+  "query": "Franklin, TN"
+ },
+ "New Braunfels, TX (residence)": {
+  "lat": 29.70283,
+  "lng": -98.12573,
+  "precision": "city",
+  "query": "New Braunfels, TX"
+ },
+ "New York, NY": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "precision": "city",
+  "query": "New York, NY"
+ },
+ "PO Box 4070, Batesburg-Leesville, SC 29070 (physical address unavailable)": {
+  "lat": 33.91014,
+  "lng": -81.53733,
+  "precision": "city",
+  "query": "Batesburg-Leesville, SC 29070"
+ },
+ "PO Box 5702, Plant City, FL 33563": {
+  "lat": 28.01633,
+  "lng": -82.12348,
+  "precision": "city",
+  "query": "Plant City, FL 33563"
+ },
+ "Washington, DC (local servicemembers)": {
+  "lat": 38.8951,
+  "lng": -77.03638,
+  "precision": "city",
+  "query": "Washington, DC"
+ }
+}
