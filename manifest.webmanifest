@@ -1,0 +1,16 @@
+{
+  "name": "Rededicate 250 Directory",
+  "short_name": "Rededicate 250",
+  "description": "A map of the speakers and groups at the May 17, 2026 Rededicate 250 event on the National Mall, linked to a companion spreadsheet and video timestamps.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b2a41",
+  "theme_color": "#1b2a41",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

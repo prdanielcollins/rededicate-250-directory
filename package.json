@@ -1,0 +1,8 @@
+{
+  "name": "rededicate-250-directory",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build_data.py",
+    "dev": "python3 -m http.server 8080"
+  }
+}

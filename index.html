@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rededicate 250 Directory</title>
+<meta name="description" content="An interactive map and directory of the speakers, performers and groups at the May 17, 2026 Rededicate 250 event on the National Mall, with quotes, sources and livestream timestamps.">
+<meta name="theme-color" content="#1b2a41">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/leaflet/leaflet.js" defer></script>
+<script src="app.js" defer></script>
+<script src="pwa.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#map">Skip to the map</a>
+
+<header class="bar">
+  <div class="bar-title">
+    <h1 id="site-title">Rededicate 250 Directory</h1>
+    <p class="bar-sub">Speakers, performers and groups at the National Mall, May 17, 2026</p>
+  </div>
+  <div class="bar-actions">
+    <a class="btn btn-chrome bar-wide" href="credits.html">Credits</a>
+    <button type="button" class="btn btn-chrome btn-icon" id="theme-toggle" aria-label="Switch colour theme"></button>
+    <button type="button" class="btn btn-chrome" id="about-open" aria-haspopup="dialog" hidden>About</button>
+  </div>
+</header>
+
+<aside class="panel" id="panel" aria-label="Directory" data-open="false">
+  <button type="button" class="panel-handle" id="panel-handle" aria-expanded="false" aria-controls="panel-body">
+    <span>Directory</span>
+    <span class="chevron" aria-hidden="true"></span>
+  </button>
+  <div class="panel-body" id="panel-body">
+    <div class="filters" role="search">
+      <label class="filters-label" for="q">Search names and details</label>
+      <input type="search" id="q" class="search" autocomplete="off" spellcheck="false">
+      <fieldset class="legend" id="cats">
+        <legend class="filters-label">Categories</legend>
+      </fieldset>
+    </div>
+    <p class="status" id="status" role="status"></p>
+    <div class="empty" id="empty" hidden>
+      <p>No entries match the search and categories chosen.</p>
+      <button type="button" class="btn" id="reset">Show all entries</button>
+    </div>
+    <div id="list"></div>
+  </div>
+</aside>
+
+<main class="stage">
+  <div id="map" role="region" aria-label="Map of directory entries"></div>
+  <div class="notice" id="notice" role="status" hidden>
+    <p id="notice-text"></p>
+    <button type="button" class="btn" id="reload" hidden>Reload</button>
+  </div>
+  <noscript>
+    <div class="notice">
+      <p>This directory maps the speakers, performers and groups at the May 17, 2026 Rededicate 250 event. It needs JavaScript to draw the map and list.</p>
+    </div>
+  </noscript>
+</main>
+
+<dialog class="about" id="about" aria-labelledby="about-title">
+  <header class="about-head">
+    <h2 id="about-title">About this directory</h2>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </header>
+  <div class="about-body">
+    <div class="prose" id="about-intro"></div>
+    <h3>Source material</h3>
+    <ul class="about-links" id="about-record"></ul>
+    <h3 id="about-links-head">Links and further reading</h3>
+    <ul class="about-links" id="about-links"></ul>
+    <p class="about-links"><a href="credits.html">Credits and licences</a></p>
+  </div>
+</dialog>
+</body>
+</html>

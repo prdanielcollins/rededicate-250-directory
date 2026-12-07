@@ -1,0 +1,3678 @@
+{
+ "title": "Rededicate 250 Directory",
+ "intro": [
+  "On May 17, 2026, the \"Rededicate 250\" event took place on the National Mall in Washington, DC. Politicians, religious leaders, musicians, and influencers from around the country gathered to rededicate the country to God, which they believed to be in continuity with its founding principles.",
+  "Click on the various points on the map to see information about each speaker, with a key quote from their speech. I invite you to ponder the connections and patterns of these speakers, many of whom are commonly identified as leaders of the Christian Nationalist movement. Do you agree with their vision of America? If not, do you see why someone might?",
+  "All fields marked \"Description\" come directly from the Rededicate 250 Website.",
+  "To view sources and hyperlinked timestamps, visit the companion sheet.",
+  "Timestamps correspond to Fox 5 Washington DC's archived livestream.",
+  "Further reading:",
+  "Tim Alberta, \"The Kingdom, the Power, and the Glory\" (2024)",
+  "Matthew Taylor, \"The Violent Take It by Force\" (2024)"
+ ],
+ "links": [
+  {
+   "label": "Rededicate 250 website",
+   "url": "https://freedom250.org/celebration/rededicate-250-a-national-jubilee-of-prayer-praise-and-thanksgiving"
+  },
+  {
+   "label": "Companion sheet",
+   "url": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit"
+  },
+  {
+   "label": "Fox 5 Washington DC livestream",
+   "url": "https://www.youtube.com/watch?v=tkPG15hmd4I"
+  },
+  {
+   "label": "Tim Alberta, \"The Kingdom, the Power, and the Glory\" (2024)",
+   "url": "https://www.harpercollins.com/products/the-kingdom-the-power-and-the-glory-tim-alberta?variant=70038804332578"
+  },
+  {
+   "label": "Matthew Taylor, \"The Violent Take It by Force\" (2024)",
+   "url": "https://www.broadleafbooks.com/store/product/9781506497785/The-Violent-Take-It-by-Force"
+  }
+ ],
+ "video": {
+  "id": "tkPG15hmd4I",
+  "url": "https://www.youtube.com/watch?v=tkPG15hmd4I"
+ },
+ "sheet": {
+  "url": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit"
+ },
+ "categories": [
+  {
+   "id": "public-leadership",
+   "name": "Public Leadership",
+   "count": 11
+  },
+  {
+   "id": "faith-leaders",
+   "name": "Faith Leaders",
+   "count": 21
+  },
+  {
+   "id": "authors-media-and-witnesses",
+   "name": "Authors, Media, and Witnesses",
+   "count": 7
+  },
+  {
+   "id": "musical-and-ceremonial",
+   "name": "Musical and Ceremonial",
+   "count": 6
+  },
+  {
+   "id": "groups",
+   "name": "Groups",
+   "count": 10
+  }
+ ],
+ "entries": [
+  {
+   "id": "president-donald-j-trump",
+   "name": "President Donald J. Trump",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "1600 Pennsylvania Avenue, Washington, DC 20500",
+   "lat": 38.89764,
+   "lng": -77.03655,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "47th President of the United States"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 14, 1946"
+    },
+    {
+     "label": "Origin",
+     "value": "Queens, NY"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Non-Denominational"
+    },
+    {
+     "label": "Credentials",
+     "value": "BS in Economics, Wharton School (UPenn)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1600 Pennsylvania Avenue, Washington, DC 20500"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "[only reads II Chronicles 7:11-22 verbatim in a modified KJV- not NKJV or RSV. Passage references Solomonic covenant, blessings and curses depending on faithfulness of the people] (6:18:44)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:18:44",
+     "seconds": 22724,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=22724s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.whitehousehistory.org/bios/donald-j-trump"
+    },
+    {
+     "label": "2",
+     "url": "https://www.britannica.com/biography/Donald-Trump"
+    },
+    {
+     "label": "3",
+     "url": "https://www.americamagazine.org/politics-society/2020/10/24/trump-confirmed-presbyterian-now-identifies-non-denominational/"
+    }
+   ],
+   "sheetRow": 3,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A3:J3"
+  },
+  {
+   "id": "vice-president-jd-vance",
+   "name": "Vice President JD Vance",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "1 Observatory Circle NW, Washington, DC 20008",
+   "lat": 38.92301,
+   "lng": -77.06548,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Vice President of the United States"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "August 2, 1984"
+    },
+    {
+     "label": "Origin",
+     "value": "Middletown, OH"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Roman Catholic"
+    },
+    {
+     "label": "Credentials",
+     "value": "JD, Yale Law School; BA in Political Science and Philosophy, OSU"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1 Observatory Circle NW, Washington, DC 20008"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"As my dear friend, the late, great Charlie Kirk put it, 'All law reflects a morality. Neither Law nor morality appears in a vacuum, but ultimately come from religion. And the morality and religion that formed the American consciousness were decidedly Christian, founded upon the principles and the divinity of Jesus Christ.\" (7:46:12)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "7:46:12",
+     "seconds": 27972,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=27972s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.ebsco.com/research-starters/biography/j-d-vance/"
+    }
+   ],
+   "sheetRow": 4,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A4:J4"
+  },
+  {
+   "id": "speaker-mike-johnson",
+   "name": "Speaker Mike Johnson",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "521 Cannon House Office Building, 27 Independence Ave SE, Washington, DC 20003",
+   "lat": 38.88626,
+   "lng": -77.0063,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "56th Speaker of the U.S. House of Representatives"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "January 30, 1972"
+    },
+    {
+     "label": "Origin",
+     "value": "Shreveport, LA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Southern Baptist"
+    },
+    {
+     "label": "Credentials",
+     "value": "JD, LSU; BS in Business Adminstration, LSU"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "521 Cannon House Office Building, 27 Independence Ave SE, Washington, DC 20003"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Our heavenly Father, we thank you, thank you so much for this great day that you've given us here. We remember that your mighty hand has been upon our nation from the very beginning- since Christopher Columbus set sail [to] the New World, since the settlers at Jamestown planted the cross at Cape Henry, and since the Pilgrims and Plymouth made a covenant to give you the glory [continues to describe the Revolution and more recent history] ...In recent years, we've seen sinister ideologies sow confusion and discord among our people. We've witnessed attacks on our history, on our heroes, and the cherished moral and spiritual identity of this great nation. These voices insist to the young and impressionable that our story, the American story, is one of oppression and hypocrisy and failure, and that this story can only be understood through the lens of our sins. But Father, we reject that. We rebuke it. In your name. Those voices have [sought] to distort the self-evident truth that we know so well, that our founders boldly proclaimed in the Declaration, that our rights do not derive from the government. They come from you, our creator and heavenly Father.\" (6:28:24)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:28:24",
+     "seconds": 23304,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=23304s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.legistorm.com/person/bio/242539/James_Michael_Johnson.html"
+    },
+    {
+     "label": "2",
+     "url": "https://mikejohnson.house.gov/about/"
+    }
+   ],
+   "sheetRow": 5,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A5:J5"
+  },
+  {
+   "id": "secretary-marco-rubio",
+   "name": "Secretary Marco Rubio",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "2201 C St NW, Washington, DC 20520",
+   "lat": 38.8945,
+   "lng": -77.04847,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "72nd United States Secretary of State"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "May 28, 1971"
+    },
+    {
+     "label": "Origin",
+     "value": "Miami, FL"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Roman Catholic"
+    },
+    {
+     "label": "Credentials",
+     "value": "JD, UMiami; BS in Political Science, University of Florida"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "2201 C St NW, Washington, DC 20520"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"This is who we are. This is who we have always been. America is still a young nation measured against the record of history. And from the beginning, we have carried the belief that our country represents something new in the world. But the soul of our nation has always been rooted in an ancient faith.\" (5:34:16)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:34:16",
+     "seconds": 20056,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=20056s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://millercenter.org/marco-rubio-2025"
+    },
+    {
+     "label": "2",
+     "url": "https://news.miami.edu/law/stories/2025/01/marco-rubio-takes-the-helm-as-us-secretary-of-state.html"
+    },
+    {
+     "label": "3",
+     "url": "https://www.britannica.com/biography/Marco-Rubio"
+    }
+   ],
+   "sheetRow": 6,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A6:J6"
+  },
+  {
+   "id": "secretary-pete-hegseth",
+   "name": "Secretary Pete Hegseth",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "1400 Defense Pentagon, Washington, DC 20301",
+   "lat": 38.87089,
+   "lng": -77.0547,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "29th United States Secretary of War"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 6, 1980"
+    },
+    {
+     "label": "Origin",
+     "value": "Minneapolis, MN"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Reformed Evangelical (CREC)"
+    },
+    {
+     "label": "Credentials",
+     "value": "Master of Public Policy, Kennedy School of Government (Harvard); AB in Politics, Princeton"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1400 Defense Pentagon, Washington, DC 20301"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[referencing contested narrative of Washington's prayer at Valley Forge] Let us pray as he did. Let us pray without ceasing. Let us pray for our nation on bended knee. And let us ask our Lord and Savior Jesus Christ, as Washington did on that momentous day, so help us God.\" (2:32:02)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:32:02",
+     "seconds": 9122,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=9122s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://millercenter.org/pete-hegseth-2025"
+    },
+    {
+     "label": "2",
+     "url": "https://theconversation.com/what-is-crec-and-how-does-it-shape-pete-hegseths-religious-rhetoric-279637"
+    }
+   ],
+   "sheetRow": 7,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A7:J7"
+  },
+  {
+   "id": "director-tulsi-gabbard",
+   "name": "Director Tulsi Gabbard",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "1500 Tysons McLean Dr, McLean, VA 22102",
+   "lat": 38.9339,
+   "lng": -77.20316,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Director of National Intelligence"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "April 12, 1981"
+    },
+    {
+     "label": "Origin",
+     "value": "Leloaloa, American Samoa"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Hindu (Science of Identity Foundation)"
+    },
+    {
+     "label": "Credentials",
+     "value": "BS in Business Administration, Hawaii Pacific University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1500 Tysons McLean Dr, McLean, VA 22102"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Now, our founders knew their time was short. They knew that the road ahead was uncertain. The foundation of our independence is our dependence upon the supreme soul, who's the supreme controller. Now all of us and all of our leaders need to get on our knees and prostrate ourselves before the supreme Lord, acknowledging that we are totally dependent upon him for our success, indeed, for our survival. Too often leaders in this world have our eyes covered in pride borne out of our relative power, fame, or authority. We lose sight of the fact that we are tiny, and our time on this planet is extremely short. And yet we see ourselves as the controllers competing with each other over who is number 1. But the truth is, there's only one number 1, and that's God.\" (7:08:38)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "7:08:38",
+     "seconds": 25718,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=25718s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://awpc.cattcenter.iastate.edu/directory/tulsi-gabbard"
+    },
+    {
+     "label": "2",
+     "url": "https://www.civilbeat.org/2026/06/leaked-documents-show-gabbard-familys-deep-ties-to-sect-leader/"
+    }
+   ],
+   "sheetRow": 8,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A8:J8"
+  },
+  {
+   "id": "senator-tim-scott",
+   "name": "Senator Tim Scott",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "104 Hart Senate Office Building, Washington, DC 20510",
+   "lat": 38.89285,
+   "lng": -77.00417,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "United States Senator from South Carolina"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 19, 1965"
+    },
+    {
+     "label": "Origin",
+     "value": "North Charleston, SC"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Non-Denominational"
+    },
+    {
+     "label": "Credentials",
+     "value": "BS in Political Science, Charleston Southern University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "104 Hart Senate Office Building, Washington, DC 20510"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Dr. King did not lead from merely a podium. He led from the pulpit. His dream was not a political speech. It was a sermon. He said, 'Let justice flow on like a river, righteousness like a never-failing stream,' Amos 5:24. He called America not to be a new nation, but to honor its founding promise, echoing the words of Frederick Douglass in 1852 in the face of slavery. Here's what he said: the principles in the Declaration of Independence are saving principles. Can I get an amen? Saving principles. Stand by those principles, be true to them on all occasions, in all places, against all foes, and at whatever the cost.\" (3:46:00)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:46:00",
+     "seconds": 13560,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=13560s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.scott.senate.gov/about/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.seacoast.org/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.britannica.com/biography/Tim-Scott"
+    },
+    {
+     "label": "4",
+     "url": "https://www.scott.senate.gov/contact/"
+    }
+   ],
+   "sheetRow": 9,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A9:J9"
+  },
+  {
+   "id": "ambassador-monica-crowley",
+   "name": "Ambassador Monica Crowley",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "2201 C St NW, Washington, DC, 20520",
+   "lat": 38.8945,
+   "lng": -77.04847,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "35th Chief of Protocol of the United States"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 19, 1968"
+    },
+    {
+     "label": "Origin",
+     "value": "Fort Huachuca, AZ"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Christian"
+    },
+    {
+     "label": "Credentials",
+     "value": "PhD in International Relations, Columbia University; MA & MPhil in International Relations, Columbia; BA in English, Colgate University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "2201 C St NW, Washington, DC, 20520"
+    },
+    {
+     "label": "Pillar",
+     "value": "not seen on video"
+    },
+    {
+     "label": "Quote",
+     "value": "n/a"
+    }
+   ],
+   "timestamps": [],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.legistorm.com/person/bio/266239/Monica_Elizabeth_Crowley.html"
+    },
+    {
+     "label": "2",
+     "url": "https://www.youtube.com/shorts/54wRqtO3pHI"
+    }
+   ],
+   "sheetRow": 10,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A10:J10"
+  },
+  {
+   "id": "dr-ben-carson",
+   "name": "Dr. Ben Carson",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "50 F St NW Ste 530, Washington, DC 20001",
+   "lat": 38.89718,
+   "lng": -77.01018,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Founder and Chairman of the American Cornerstone Institute, Former U.S. Secretary of Housing and Urban Development and renowned neurosurgeon"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 18, 1951"
+    },
+    {
+     "label": "Origin",
+     "value": "Detroit, MI"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Seventh-Day Adventist"
+    },
+    {
+     "label": "Credentials",
+     "value": "MD, University of Michigan (residency in neurosurgery, Johns Hopkins); BA in Psychology, Yale University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "50 F St NW Ste 530, Washington, DC 20001"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"You know, 250 years ago, America was born in a Declaration of Independence that began with the revolutionary acknowledgement that our rights come from God and not from government. And it ended with an appeal to divine providence for protection. The Lord heard that call and there has been no nation since that time that has been so blessed. We're so blessed to be here. You know, my wife and I have been to 68 countries and I can tell you that there is no place like America. We need to make sure it stays that way.\" (6:09:40)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:09:40",
+     "seconds": 22180,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=22180s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.britannica.com/biography/Ben-Carson"
+    },
+    {
+     "label": "2",
+     "url": "https://americancornerstone.org/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.charitynavigator.org/ein/861545903"
+    }
+   ],
+   "sheetRow": 11,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A11:J11"
+  },
+  {
+   "id": "major-general-patrick-brady-usa-ret",
+   "name": "Major General Patrick Brady, USA (Ret.)",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "New Braunfels, TX (residence)",
+   "lat": 29.70283,
+   "lng": -98.12573,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Medal of Honor Recipient and retired United States Army Major General"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "October 1, 1936"
+    },
+    {
+     "label": "Origin",
+     "value": "Philip, SD"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Roman Catholic"
+    },
+    {
+     "label": "Credentials",
+     "value": "Major General, US Army; Congressional Medal of Honor; \"Bachelor's in Psychology,\" Seattle University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "New Braunfels, TX (residence)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"America does not have a royalty, but we do have a nobility. America's nobility is called \"veterans.\" I'm so proud to be part of our nobility. These are men and women who are grounded in faith, who believe that life has no meaning unless lived for the benefit of future generations. They are the great blood donors to our freedom. They are the vault for the values of this nation. They are the miracle that made us. We don't believe we did America a favor by our service and sacrifice; we believe God did us a favor by allowing us to be born in this great country.\" (3:18:21)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:18:21",
+     "seconds": 11901,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=11901s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://archive.org/details/isbn_9781579652401/page/23/mode/2up?q=Brady"
+    },
+    {
+     "label": "2",
+     "url": "https://nationalaviation.org/enshrinee/patrick-henry-brady/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.cmohs.org/recipients/patrick-h-brady?gad_source=1&gad_campaignid=18928703474&gbraid=0AAAAAo7H1yTLevJmqiH9Fw-qy8InznPo_&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo37aIJ0eCC-rYgxZN3x1RD4vwHpfr5V0pB6ehW3NN6tUAr9LNXTwsBoCI_kQAvD_BwE"
+    },
+    {
+     "label": "4",
+     "url": "https://news4sanantonio.com/news/local/medal-of-honor-recipients-inspire-next-generation-gather-in-san-antonio"
+    }
+   ],
+   "sheetRow": 12,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A12:J12"
+  },
+  {
+   "id": "dr-larry-arnn",
+   "name": "Dr. Larry Arnn",
+   "category": "public-leadership",
+   "color": "#C2185B",
+   "address": "33 E College St, Hillsdale, MI 49242",
+   "lat": 41.9315,
+   "lng": -84.63501,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "12th President of Hillsdale College"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "October 8, 1952"
+    },
+    {
+     "label": "Origin",
+     "value": "Borger, TX"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Christian"
+    },
+    {
+     "label": "Credentials",
+     "value": "PhD, MA in Government, Claremont Graduate School; BA in Political Science & Accounting, Arkansas State University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "33 E College St, Hillsdale, MI 49242"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"We know we live in serious times because the Declaration of Independence is controversial. Its meaning is contested or repudiated and its authors are condemned. This very meeting is criticized as an attempt to turn America into a Christian nation. The Declaration says that under the laws of nature and nature's God, no human being may rule another without his consent. In this respect, it is just like the New Testament that makes each of us responsible for his own salvation.\" (3:04:17)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:04:17",
+     "seconds": 11057,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=11057s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.hillsdale.edu/faculty/larry-p-arnn/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.hillsdale.edu/about/contact-us/"
+    },
+    {
+     "label": "3",
+     "url": "https://encyclopediaofarkansas.net/entries/larry-paul-arnn-15665/"
+    }
+   ],
+   "sheetRow": 13,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A13:J13"
+  },
+  {
+   "id": "franklin-graham",
+   "name": "Franklin Graham",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "801 Bamboo Rd, Boone, NC 28607",
+   "lat": 36.18975,
+   "lng": -81.63043,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "President and CEO of Samaritan's Purse and the Billy Graham Evangelistic Association"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "July 14, 1952"
+    },
+    {
+     "label": "Origin",
+     "value": "Asheville, NC"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Non-Denominational"
+    },
+    {
+     "label": "Credentials",
+     "value": "Ordained pastor; BA in Business, Appalachian State University; AS (field unknown), Montreat College"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "801 Bamboo Rd, Boone, NC 28607"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Our nation was born in a struggle 250 years ago and we're still in a struggle today. Our struggle then was to be free from British rule. But our struggle today is to be free from the rule of sins that are weakening the foundations of our great republic [goes on to cite I Timothy 3:1-5 with dramatic flourish]...Things that would never have been talked about thirty years ago, sinful behavior that should make us blush is now celebrated and flaunted on Main Street America. America has become morally rotten, completely sick with sin. Transgenderism, same-sex marriage, opening women's locker rooms to men are just the tip of the iceberg. Why do we need to rededicate ourselves? When God sent the flood and destroyed the earth...\" (4:13:42)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "4:13:42",
+     "seconds": 15222,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=15222s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://media.billygraham.org/franklin-graham-biography/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.cnn.com/CNN/Programs/people/shows/graham/timeline.html"
+    },
+    {
+     "label": "3",
+     "url": "https://www.samaritanspurse.org/our-ministry/franklin-graham-biography/"
+    },
+    {
+     "label": "4",
+     "url": "https://fconline.foundationcenter.org/fdo-grantmaker-profile/?key=SAMA022"
+    }
+   ],
+   "sheetRow": 18,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A18:J18"
+  },
+  {
+   "id": "bishop-robert-barron",
+   "name": "Bishop Robert Barron",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "21 1st Ave SW, Rochester, MN 55902",
+   "lat": 44.02322,
+   "lng": -92.46461,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Bishop of the Diocese of Winona-Rochester and Founder of Word on Fire Catholic Ministries"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "November 19, 1959"
+    },
+    {
+     "label": "Origin",
+     "value": "Chicago, IL"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Roman Catholic"
+    },
+    {
+     "label": "Credentials",
+     "value": "Consecrated bishop, ordained priest; SThD, Institut Catholique de Paris; STL, Mundelein Seminary; MA, BA in Philosophy, Catholic University of America"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "21 1st Ave SW, Rochester, MN 55902"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst (came back in Part III for a brief prayer)"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[contrasting classical and ostensibly Christian influence on the American Revolution] In the ancient world, rights were granted to some, denied to almost everybody else. But the founders insisted that rights don't come from the government, they don't come from majority vote, they come from God, and therefore they belong to everyone. [pauses, looks to audience for applause, which doesn't come] No, we should applaud that, it's so basic to our democracy! [polite, subdued applause] Because listen, if rights come from the government or from the majority consensus, they could be rescinded.\" (4:38:08)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "4:38:08",
+     "seconds": 16688,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=16688s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.catholic-hierarchy.org/bishop/bbarronr.html"
+    },
+    {
+     "label": "2",
+     "url": "https://www.wordonfire.org/about/bishop-robert-barron/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.chicagocatholic.com/chicagoland/-/article/2021/11/17/the-rectors-who-have-led-mundelein-seminary"
+    },
+    {
+     "label": "4",
+     "url": "https://www.catholic.edu/all-stories/bishop-robert-barron-be-catholic-universitys-2025-commencement-speaker"
+    },
+    {
+     "label": "5",
+     "url": "https://www.postbulletin.com/business/diocese-to-open-a-new-catholic-media-studio-in-downtown-rochester"
+    }
+   ],
+   "sheetRow": 19,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A19:J19"
+  },
+  {
+   "id": "cardinal-timothy-dolan",
+   "name": "Cardinal Timothy Dolan",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "488 Madison Ave 3rd Floor, New York, NY 10022",
+   "lat": 40.75891,
+   "lng": -73.97528,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Archbishop Emeritus of the Archdiocese of New York and Former President of the United States Conference of Catholic Bishops"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "February 6, 1950"
+    },
+    {
+     "label": "Origin",
+     "value": "St Louis, MO"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Roman Catholic"
+    },
+    {
+     "label": "Credentials",
+     "value": "Named Cardinal, Consecrated bishop, ordained priest; PhD in Church History, Catholic University of America; STL, Pontifical University of St Thomas Aquinas"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "488 Madison Ave 3rd Floor, New York, NY 10022"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"As our country pauses to thank Almighty God for guiding our nation unfailingly over the last 250 years, you know as well as I do in every chapter of the American story, our faith in God has been the bedrock of our greatness, the source of our success. Boy, going back to the days of the Revolutionary War, our very way of life has been defined in part by a few key principles: prayer, trust, worship, the sabbath, loyalty to family, freedom of religion, the power and strength of democracy, the principle of subsidiarity, devotion to the common good. In other words, our deepest values as a country have always been rooted in our identity a people of God and anchored in the reality that we're not only American citizens- you bet we are- and grateful for it. But that we are bound someday to be citizens of heaven. Our founders knew that. They knew that in order to be faithful and productive citizens and true patriots, well, we must  recognize that we are children of God first, right?\" (6:05:55)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:05:55",
+     "seconds": 21955,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=21955s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.archny.org/cardinal-dolan"
+    },
+    {
+     "label": "2",
+     "url": "https://www.catholic-hierarchy.org/bishop/bdolan.html"
+    }
+   ],
+   "sheetRow": 20,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A20:J20"
+  },
+  {
+   "id": "pastor-jack-graham",
+   "name": "Pastor Jack Graham",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "6801 W Park Blvd, Plano, TX 75093",
+   "lat": 33.02852,
+   "lng": -96.84694,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Pastor of Prestonwood Baptist Church"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 30, 1950"
+    },
+    {
+     "label": "Origin",
+     "value": "Conway, AR"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Southern Baptist"
+    },
+    {
+     "label": "Credentials",
+     "value": "Past President, Southern Baptist Convention; Pastor; DMin, MDiv, Southwestern Baptist Theological Seminary; BS (subject unknown), Hardin-Simmons University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "6801 W Park Blvd, Plano, TX 75093"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"I am so glad that our president and commander-in-chief Donald Trump has invited us here to pray, to worship, to seek the God of heaven. There was a commander-in-chief three thousand years ago by the name of Joshua...\" (5:18:57)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:18:57",
+     "seconds": 19137,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=19137s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.sbhla.org/wp-content/uploads/877.pdf"
+    },
+    {
+     "label": "2",
+     "url": "https://prestonwood.org/about/our-staff/dr-jack-graham/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.instagram.com/p/DLhiko_swrv/"
+    }
+   ],
+   "sheetRow": 21,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A21:J21"
+  },
+  {
+   "id": "pastor-jentezen-franklin",
+   "name": "Pastor Jentezen Franklin",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "3001 McEver Rd, Gainesville, GA 30504",
+   "lat": 34.27234,
+   "lng": -83.8838,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Pastor of Free Chapel, New York Times Bestselling Author, and Host of the \"Kingdom Connection\""
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "July 21, 1962"
+    },
+    {
+     "label": "Origin",
+     "value": "Wilson, NC"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Pentecostal"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; Undergraduate studies in Music at Atlantic Christian College (saxophone; dropped out to pursue ministry)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "3001 McEver Rd, Gainesville, GA 30504"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[referencing Elijah in I Kings 18 'seeding the clouds with prayer'] We're sowing seeds and cloud-seeding the clouds for future generations. Every time you clap your hands in praise to God, you're seeding and invisibile vapors are going up, forming clouds over the White House, forming clouds over the Supreme Court, forming clouds over the Congress.\" (6:50:15)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:50:15",
+     "seconds": 24615,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=24615s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://mgmministries.org/jentezen-franklin/"
+    },
+    {
+     "label": "2",
+     "url": "https://jentezenfranklin.org/about"
+    },
+    {
+     "label": "3",
+     "url": "https://catholichristian.com/people/jentezen-franklin"
+    },
+    {
+     "label": "4",
+     "url": "https://freechapel.org/contact"
+    }
+   ],
+   "sheetRow": 22,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A22:J22"
+  },
+  {
+   "id": "pastor-jonathan-falwell",
+   "name": "Pastor Jonathan Falwell",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "1 Mountain View Rd, Lynchburg, VA 24502",
+   "lat": 37.36065,
+   "lng": -79.17303,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Chancellor of Liberty University and Senior Pastor of Thomas Road Baptist Church"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 7, 1966"
+    },
+    {
+     "label": "Origin",
+     "value": "Lynchburg, VA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Southern Baptist"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; JD, William Howard Taft University; MA in Religion, Liberty Baptist Theological Seminary; BS (subject unknown)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1 Mountain View Rd, Lynchburg, VA 24502"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Let us come together in our shared desire for this nation to be again, once again, that shining city that is set upon a hill. Let us see one another not as foes and enemies, but as partners in this great experiment which is America.\" (3:01:23)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:01:23",
+     "seconds": 10883,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=10883s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://web.archive.org/web/20140109035155/http://www.liberty.edu/media/1410/archive_finding_aids/FAL%20RG-06.pdf"
+    },
+    {
+     "label": "2",
+     "url": "https://trbc.org/staff/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.simonandschuster.com/authors/Jonathan-Falwell/45772037"
+    },
+    {
+     "label": "4",
+     "url": "https://www.liberty.edu/about/chancellor-of-liberty-university/"
+    }
+   ],
+   "sheetRow": 23,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A23:J23"
+  },
+  {
+   "id": "pastor-samuel-rodriguez",
+   "name": "Pastor Samuel Rodriguez",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "6555 44th St, Sacramento, CA 95823",
+   "lat": 38.5066,
+   "lng": -121.4553,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Lead Pastor of New Season Church and President of the National Hispanic Christian Leadership Conference"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 29, 1969"
+    },
+    {
+     "label": "Origin",
+     "value": "Bethlehem, PA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Assemblies of God"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; MA in Educational Leadership, LeHigh University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "6555 44th St, Sacramento, CA 95823"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"On this 250th anniversary of our nation's founding, we gather to prayerfully declare the following: America is not done with God, and God is not done with America.\" (1:20:23)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "1:20:23",
+     "seconds": 4823,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=4823s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.facebook.com/Rev.SamuelRodriguez/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.facebook.com/pastortonysuarez/posts/happy-birthday-rev-samuel-rodriguez-that-first-photo-is-from-the-night-bishop-an/2561247080602900/"
+    },
+    {
+     "label": "3",
+     "url": "https://erlc.com/profile/samuel-rodriguez/"
+    },
+    {
+     "label": "4",
+     "url": "https://www.newseasonworship.org/"
+    }
+   ],
+   "sheetRow": 24,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A24:J24"
+  },
+  {
+   "id": "rabbi-meir-soloveichik",
+   "name": "Rabbi Meir Soloveichik",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "2 West 70th St, New York, NY 10023",
+   "lat": 40.77497,
+   "lng": -73.97729,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Rabbi of Congregation Shearith Israel in New York City"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "July 29, 1977"
+    },
+    {
+     "label": "Origin",
+     "value": "Chicago, IL"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Modern Orthodox Judaism"
+    },
+    {
+     "label": "Credentials",
+     "value": "Semikha (ordained Rabbi), Rabbi Isaac Elchanan Theological Seminary; PhD in Religion, Princeton University; Bachelor's (field unknown) at Yeshiva College"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "2 West 70th St, New York, NY 10023"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[reflecting on Isaiah Berlin's Jewish heritage and writing of God Bless America] In the years that followed 1938, the prayer that is 'God Bless America' was carried by American soldiers who defeated evil, liberating Europe and the world. And it is a reminder, as hatred of Jews makes itself manifest again, that antisemitism is utterly unamerican. The power and popularity of 'God Bless America' reveals to us that America's passion for prayer, and its love of liberty, are always intertwined.\" (3:36:27)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:36:27",
+     "seconds": 12987,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=12987s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.legistorm.com/person/bio/502879/Meir_Yaakov_Soloveichik.html"
+    },
+    {
+     "label": "2",
+     "url": "https://www.encounterbooks.com/authors/meir-y-soloveichik/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.shearithisrael.org/about/staff/professional-team/"
+    }
+   ],
+   "sheetRow": 25,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A25:J25"
+  },
+  {
+   "id": "dr-robert-jeffress",
+   "name": "Dr. Robert Jeffress",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "1707 San Jacinto, Dallas, TX 75201",
+   "lat": 32.78516,
+   "lng": -96.80037,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Pastor of First Baptist Dallas"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "November 29, 1955"
+    },
+    {
+     "label": "Origin",
+     "value": "Texas"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Southern Baptist"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; DMin, Southwestern Baptist Theological Seminary; ThM, Dallas Theological Seminary; BA in Business & Communications, Baylor University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1707 San Jacinto, Dallas, TX 75201"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"As my friend Gary Bower notes, these leaders who loved our country and loved our God would be called Christian Nationalists today. And it is a title they would have gladly embraced. And by the way, if being a Christian nationalist means loving Jesus and loving America, count me in!\" (1:58:44)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "1:58:44",
+     "seconds": 7124,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=7124s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.themoviedb.org/person/5375417-robert-jeffress"
+    },
+    {
+     "label": "2",
+     "url": "https://daystar.com/robert-jeffress"
+    },
+    {
+     "label": "3",
+     "url": "https://firstdallas.org/"
+    }
+   ],
+   "sheetRow": 26,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A26:J26"
+  },
+  {
+   "id": "pastor-jonathan-jp-pokluda",
+   "name": "Pastor Jonathan \"JP\" Pokluda",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "401 Stageline Dr, McGregor, TX 76657",
+   "lat": 31.4367,
+   "lng": -97.40809,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Lead Pastor of Harris Creek Baptist Church, Author, and Host of the \"Becoming Something Podcast\""
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "November 9, 1980"
+    },
+    {
+     "label": "Origin",
+     "value": "South Texas"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Non-Denominational (church belongs to SBC, but this isn't on their website)"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; previous career in \"corporate world\" (education details unavailable)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "401 Stageline Dr, McGregor, TX 76657"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Between 1 and 10, ten being certain, one being not so sure, if you were to die today, how certain are you that you would go to heaven?...And I'm telling you, the only thing that you can do in hell is pay for your sins forever, so the only person who doesn't have to go to hell is a person whose sins have been paid for. Every sin will either be paid for- in eternity, or on the cross.\" (5:26:24)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:26:24",
+     "seconds": 19584,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=19584s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.wacoan.com/called-to-an-abundant-life/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.wacoan.com/called-to-an-abundant-life/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.jonathanpokluda.com/about"
+    },
+    {
+     "label": "4",
+     "url": "https://churches.sbc.net/church/harris-creek-baptist-church/"
+    },
+    {
+     "label": "5",
+     "url": "https://www.harriscreek.org/"
+    }
+   ],
+   "sheetRow": 27,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A27:J27"
+  },
+  {
+   "id": "gordon-p-robertson",
+   "name": "Gordon P. Robertson",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "1000 Regent University Dr, Virginia Beach, VA 23464",
+   "lat": 36.79935,
+   "lng": -76.19222,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Chancellor of Regent University and President of Christian Broadcasting Network"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 4, 1958"
+    },
+    {
+     "label": "Origin",
+     "value": "New York, NY"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic"
+    },
+    {
+     "label": "Credentials",
+     "value": "JD, Washington and Lee; BA in History, Yale"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1000 Regent University Dr, Virginia Beach, VA 23464"
+    },
+    {
+     "label": "Pillar",
+     "value": "not seen on video"
+    },
+    {
+     "label": "Quote",
+     "value": "n/a"
+    }
+   ],
+   "timestamps": [],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.facebook.com/reel/2120941181256255"
+    },
+    {
+     "label": "2",
+     "url": "https://politifact.com/personalities/gordon-robertson/"
+    },
+    {
+     "label": "3",
+     "url": "https://virginiabusiness.com/icon-robertson/"
+    },
+    {
+     "label": "4",
+     "url": "https://www.regent.edu/virginia-beach-campus/?_gl=1*3ivgud*_up*MQ..*_ga*MTk0ODg2OTkzNC4xNzk1OTkwNTAx*_ga_6WZ9KRCLRP*czE3OTU5OTA1MDAkbzEkZzEkdDE3OTU5OTA1MDAkajYwJGwwJGgw"
+    }
+   ],
+   "sheetRow": 28,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A28:J28"
+  },
+  {
+   "id": "pastor-paula-white",
+   "name": "Pastor Paula White",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "505 E McCormick Rd, Apopka, FL 32703",
+   "lat": 28.67328,
+   "lng": -81.51165,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Advisor to the White House Faith Office"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "April 20, 1966"
+    },
+    {
+     "label": "Origin",
+     "value": "Tupelo, MS"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic (New Apostolic Reformation)"
+    },
+    {
+     "label": "Credentials",
+     "value": "NAR Apostle; Pastor"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "505 E McCormick Rd, Apopka, FL 32703"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[referencing abolitionism and the 2nd Great Awakening] From churches, prayer gatherings, and camp meetings, a moral conviction began to awaken in the conscience of the nation. And many of the voices God used were women. Women of faith who prayed, taught, organized, wrote, marched, and courageously stood against the evil of slavery when silence would have been easier. They understood that faith was not meant to remain within the church walls, but to shape the moral character of a nation.\" (2:46:22)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:46:22",
+     "seconds": 9982,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=9982s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.britannica.com/biography/Paula-White"
+    },
+    {
+     "label": "2",
+     "url": "https://religiondispatches.org/2026/04/02/top-24-leaders-new-apostolic-reformation-us"
+    },
+    {
+     "label": "3",
+     "url": "https://paulawhite.org/"
+    }
+   ],
+   "sheetRow": 29,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A29:J29"
+  },
+  {
+   "id": "apostle-guillermo-maldonado",
+   "name": "Apostle Guillermo Maldonado",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "14100 SW 144th Ave, Miami, FL 33186",
+   "lat": 25.63567,
+   "lng": -80.42779,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Founder and Senior Pastor of El Rey Jesus"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "January 10, 1965"
+    },
+    {
+     "label": "Origin",
+     "value": "Honduras"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic (New Apostolic Reformation)"
+    },
+    {
+     "label": "Credentials",
+     "value": "NAR Apostle; Pastor; \"doctorates in Christian Counseling, Ministry, and Divinity;\" Master's (unknown kind) in Practical Theology, Oral Roberts University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "14100 SW 144th Ave, Miami, FL 33186"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[praying] There's a lot of your people here today [who] need a miracle. And I release from here healing, deliverance, miracles, deliverance, miracles in their mind and in their heart, and their children and their family. Father, above all those people [who] need peace in their minds, they're struggling with depression, they're struggling with things in their life, Father, and we pray today that your power, your healing deliverance come upon them...\" (5:16:58)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:16:58",
+     "seconds": 19018,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=19018s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.famousbirthdays.com/people/guillermo-maldonado.html"
+    },
+    {
+     "label": "2",
+     "url": "https://web.archive.org/web/20241122185432/https://www.christianitytoday.com/2020/01/evangelicals-for-trump-pastor-guillermo-maldonado-miami/"
+    },
+    {
+     "label": "3",
+     "url": "https://guillermomaldonado.org/"
+    }
+   ],
+   "sheetRow": 30,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A30:J30"
+  },
+  {
+   "id": "pastor-lorenzo-sewell",
+   "name": "Pastor Lorenzo Sewell",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "13660 Stansbury, Detroit, MI 48227",
+   "lat": 42.38714,
+   "lng": -83.18139,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Pastor of 180 Church in Detroit"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "March 24, 1976"
+    },
+    {
+     "label": "Origin",
+     "value": "Detroit, MI"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; additional details unavailable"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "13660 Stansbury, Detroit, MI 48227"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"I realize and recognize that we are able to respect every faith. But when our founding fathers were thinking about blessing America, they were thinking about the God of the Bible, they were thinking about our Lord Jesus Christ!\" (7:03:43)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "7:03:43",
+     "seconds": 25423,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=25423s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.instagram.com/p/DWRKO0KjAaZ/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.usnews.com/news/politics/articles/2025-01-20/who-is-lorenzo-sewell-the-pastor-who-referenced-kings-dream-speech-in-inaugural-prayer"
+    },
+    {
+     "label": "3",
+     "url": "https://180church.cc/staff/pastor-zo/"
+    },
+    {
+     "label": "4",
+     "url": "https://www.linkedin.com/in/lorenzo-sewell-2a36ba25a/"
+    },
+    {
+     "label": "5",
+     "url": "https://180church.cc/statement-of-faith/"
+    }
+   ],
+   "sheetRow": 31,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A31:J31"
+  },
+  {
+   "id": "pastor-lou-engle",
+   "name": "Pastor Lou Engle",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "102 S Tejon St Ste 1100, Colorado Springs, CO 80903",
+   "lat": 38.83215,
+   "lng": -104.82404,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Co-Founder of TheCall and Founder of Lou Engle Ministries"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "October 9, 1953"
+    },
+    {
+     "label": "Origin",
+     "value": "Kansas City, MO"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic (New Apostolic Reformation)"
+    },
+    {
+     "label": "Credentials",
+     "value": "NAR Apostle; \"Visionary;\" Details unavailable"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "102 S Tejon St Ste 1100, Colorado Springs, CO 80903"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[screaming] What we just heard is a clarion call from our president for a covenant renewal and outpouring, but if we don't humble ourselves and pray, he actually read the curses of this covenant. Brothers and sisters, this is a hinge of history moment! And what we do right here could shift America!\" (6:22:06)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:22:06",
+     "seconds": 22926,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=22926s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.splcenter.org/resources/extremist-files/lou-engle/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.instagram.com/p/CjguwAcs2ky/"
+    },
+    {
+     "label": "3",
+     "url": "https://louengle.com/about/"
+    },
+    {
+     "label": "4",
+     "url": "https://www.ekballopasadena.org/spiritual-oversight"
+    },
+    {
+     "label": "5",
+     "url": "https://www.npr.org/transcripts/139781021"
+    }
+   ],
+   "sheetRow": 32,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A32:J32"
+  },
+  {
+   "id": "dutch-sheets",
+   "name": "Dutch Sheets",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "PO Box 4070, Batesburg-Leesville, SC 29070 (physical address unavailable)",
+   "lat": 33.91014,
+   "lng": -81.53733,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Author and Founder of Dutch Sheets Ministries"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "March 10, 1954"
+    },
+    {
+     "label": "Origin",
+     "value": "Middletown, OH"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic (New Apostolic Reformation)"
+    },
+    {
+     "label": "Credentials",
+     "value": "NAR Apostle; ordained pastor; degree (type unknown) in Biblical Studies, Christ for the Nations Institute"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "PO Box 4070, Batesburg-Leesville, SC 29070 (physical address unavailable)"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[calmly following Engel] Lord, we just conclude this session by saying you are extending your hand of mercy to this nation. Millions of prayers have been prayed today and in the past 30, 40 years. You have accepted those prayers and we say today is breakthrough day. Today is reconnection day. Today is recovenant day. Today is the day that the outpouring of your Spirit begins in our nation. We declare a new beginning for America in the mighty name of Jesus!\" (6:26:53)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:26:53",
+     "seconds": 23213,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=23213s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://okulski.org/2026/10/25/dutch-sheets/"
+    },
+    {
+     "label": "2",
+     "url": "https://religiondispatches.org/2026/04/02/top-24-leaders-new-apostolic-reformation-us"
+    },
+    {
+     "label": "3",
+     "url": "https://dutchsheets.org/contact-us/"
+    }
+   ],
+   "sheetRow": 33,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A33:J33"
+  },
+  {
+   "id": "pastor-gary-hamrick",
+   "name": "Pastor Gary Hamrick",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "650 Battlefield Pkwy SE, Leesburg, VA 20175",
+   "lat": 39.08885,
+   "lng": -77.55187,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Senior Pastor of Cornerstone Chapel and radio host"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 7, 1963"
+    },
+    {
+     "label": "Origin",
+     "value": "Details unavailable"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Calvary Chapel"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; Bachelor's (type unknown) in Biblical Studies, Bethany Bible College"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "650 Battlefield Pkwy SE, Leesburg, VA 20175"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Today, friends, we are in a spiritual war. This is a battle in our day between good and evil, between right and wrong, between truth and lies, between light and darkness. This is a battle for the very soul of America.\" (1:56:15)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "1:56:15",
+     "seconds": 6975,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=6975s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.instagram.com/p/DZTOV0hxcUB/"
+    },
+    {
+     "label": "2",
+     "url": "https://prayvotestand.org/speakers/gary-hamrick"
+    },
+    {
+     "label": "3",
+     "url": "https://cornerstonechapel.net/hello/"
+    },
+    {
+     "label": "4",
+     "url": "https://youtu.be/brnakamoWMs?si=jTI4sUV1FRkM_Qc_&t=314"
+    }
+   ],
+   "sheetRow": 34,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A34:J34"
+  },
+  {
+   "id": "bishop-kelvin-cobaris",
+   "name": "Bishop Kelvin Cobaris",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "PO Box 5702, Plant City, FL 33563",
+   "lat": 28.01633,
+   "lng": -82.12348,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Lead Pastor of New Life Church International"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "May 16, 1979"
+    },
+    {
+     "label": "Origin",
+     "value": "Orlando, FL"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Church of God (Cleveland,  TN)"
+    },
+    {
+     "label": "Credentials",
+     "value": "Bishop, pastor; Master's \"Candidate\" in Organizational Leadership, BS in Organizational Management, Palm Beach Atlantic University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "PO Box 5702, Plant City, FL 33563"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[referencing the legacy of slavery and its abolition] The danger is not that we forget entirely, but we remember selectively. If we are to move forward, we must be honest about where we've been. Let us face facts faithfully, teach truth fully, refuse to repeat what we refuse to confront. And so we come to this moment and a call to renewed reverence and national rededication, not a shallow slogan, not a political posture, but a genuine turning back to the belief that we are accountable to something higher than ourselves. To rededicate America to God is not to claim perfection. It is to confess dependence. It is to say we need wisdom beyond our justice, deeper than our systems, and mercies greater than our failures.\" (2:44:08)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:44:08",
+     "seconds": 9848,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=9848s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.facebook.com/NewLifeChurchI/posts/-happy-birthday-pastor-kelvin-l-cobaris-today-we-celebrate-the-life-leadership-a/958388400436534/"
+    },
+    {
+     "label": "2",
+     "url": "https://nlcint.org/who-we-are/"
+    },
+    {
+     "label": "3",
+     "url": "https://impactorl.wixsite.com/impactchurch/bishopkelvinbio"
+    }
+   ],
+   "sheetRow": 35,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A35:J35"
+  },
+  {
+   "id": "dr-carlos-campo",
+   "name": "Dr. Carlos Campo",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "400 4th St SW, Washington, DC 20024",
+   "lat": 38.8838,
+   "lng": -77.01745,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Chief Executive Officer of the Museum of the Bible"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 5, 1958"
+    },
+    {
+     "label": "Origin",
+     "value": "Miami Beach, FL"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Credentials",
+     "value": "University President; PhD & MA in English, UNLV; BA in Theater, UNLV"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "400 4th St SW, Washington, DC 20024"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[referencing Joshua at Jericho] In a time that's too often marked by rancor and division we pray that the walls separating neighbor from neighbor, nation from nation, and heart from heart will come tumbling down, not through anger, but through truth, humility, justice, love, and peace. And may future generations say that in our day, on this day, God once again brought down the walls that tried to divide his people. So, let's count it down and shout hallelujah: 3, 2, 1...\" (2:04:59)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:04:59",
+     "seconds": 7499,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=7499s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.imdb.com/name/nm4269530/bio/?ref_=nm_ov_ql_1"
+    },
+    {
+     "label": "2",
+     "url": "https://web.archive.org/web/20241005063740/https://www.christianitytoday.com/2013/09/can-carlos-campo-bridge-anglo-and-latino-christian-cultures/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.linkedin.com/in/carlos-campo-006b6225/"
+    },
+    {
+     "label": "4",
+     "url": "https://www.museumofthebible.org/leadership"
+    }
+   ],
+   "sheetRow": 36,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A36:J36"
+  },
+  {
+   "id": "pastor-andy-deane",
+   "name": "Pastor Andy Deane",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "34570 Monte Vista Dr, Wildomar, CA 92595",
+   "lat": 33.61836,
+   "lng": -117.26468,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Lead Pastor of Cornerstone Community Church"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "c. 1982"
+    },
+    {
+     "label": "Origin",
+     "value": "Ocean, NJ"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Calvary Chapel"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; MDiv, Southern Baptist Theological Seminary; BS in Information Systems Management, NYU"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "34570 Monte Vista Dr, Wildomar, CA 92595"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"[reflecting on his conversion experience as a college student helping first responders on 9/11] In the face of terror, we came together as one. People prayed. Neighbors helped neighbors. Churches were filled, and people turned back to God. For a brief moment, we remembered something we often forget. Our hope is not in ourselves; it's in him. That day changed me. I turned back to Jesus and I've never regretted it. As we reflect today, I'm grateful for God's mercy, for me and on our nation, then and now. But please don't miss this. The same God who met me in the darkness will meet anyone who cries out to him. Never forget.\" (3:42:17)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:42:17",
+     "seconds": 13337,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=13337s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.facebook.com/andydeane/"
+    },
+    {
+     "label": "2",
+     "url": "https://cdn.prod.website-files.com/697248204b1d47518c019931/6aac2f763dc63119cfe360e5_September-11th-Testimony-2021.pdf"
+    },
+    {
+     "label": "3",
+     "url": "https://www.cornerstone.org/staff"
+    }
+   ],
+   "sheetRow": 37,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A37:J37"
+  },
+  {
+   "id": "andy-frank",
+   "name": "Andy Frank",
+   "category": "faith-leaders",
+   "color": "#0288D1",
+   "address": "7007 W Happy Valley Rd, Peoria, AZ 85383",
+   "lat": 33.71032,
+   "lng": -112.2088,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Pastor and Worship Leader"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "c. 1977"
+    },
+    {
+     "label": "Origin",
+     "value": "Unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Non-Denominational"
+    },
+    {
+     "label": "Credentials",
+     "value": "Pastor; BM in Vocal Performance, Grand Canyon University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "7007 W Happy Valley Rd, Peoria, AZ 85383"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"We pray that the glory of God would be revealed in this place, that he draws us to himself as we worship him; Jesus said that if I am lifted up, I will draw all men and women unto myself, so we're gonna be lifting Jesus up in this house today, amen?\" (19:10)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "19:10",
+     "seconds": 1150,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=1150s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.linkedin.com/in/frankrealtygroup/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.linkedin.com/company/ccvonline/"
+    },
+    {
+     "label": "3",
+     "url": "https://ccv.church/locations/peoria"
+    }
+   ],
+   "sheetRow": 38,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A38:J38"
+  },
+  {
+   "id": "jonathan-roumie",
+   "name": "Jonathan Roumie",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "9336 Civic Center Dr, Beverly Hills, CA 90210",
+   "lat": 34.07447,
+   "lng": -118.39768,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Renowned Actor, The Chosen and the 2023 film Jesus Revolution"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "July 1, 1974"
+    },
+    {
+     "label": "Origin",
+     "value": "New York, NY"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Roman Catholic"
+    },
+    {
+     "label": "Credentials",
+     "value": "BFA, School of Visual Arts"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "9336 Civic Center Dr, Beverly Hills, CA 90210"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"For the last eight years of playing Jesus on 'The Chosen' and the last six as a voice guide on the 'Hallow' app, prayer has been at the center of my life. Not because I fancy myself a saint; far from it. But, you know, I am playing Jesus- so I'm going to pray. There's really no getting around it. Because if God hands. you the assignment of portraying, on a global stage, his own son- the savior of the world, the alpha and omega, the great 'I Am,' and you do not have faith- Lord help you! But look, God doesn't need prayers from the flawed human who plays Jesus on TV. He wants the prayers of all of his children, because that's who we are. We are his and he is ours, whether you realize it, or maybe not yet.\" (4:02:19)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "4:02:19",
+     "seconds": 14539,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=14539s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.fandango.com/people/jonathan-roumie-582859/biography"
+    },
+    {
+     "label": "2",
+     "url": "https://uscatholic.org/articles/201605/act-the-part/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.jonathanroumie.com/contact"
+    },
+    {
+     "label": "4",
+     "url": "https://www.unitedtalent.com/privacy-policy"
+    },
+    {
+     "label": "5",
+     "url": "https://www.oursundayvisitor.com/jonathan-roumie-encourages-graduates-to-commit-to-christ/"
+    }
+   ],
+   "sheetRow": 43,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A43:J43"
+  },
+  {
+   "id": "eric-metaxas",
+   "name": "Eric Metaxas",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "641 Lexington Ave 15th Floor, New York, NY 10022",
+   "lat": 40.75888,
+   "lng": -73.96964,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "New York Times Bestselling Author and Host of the Eric Metaxas Show"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 27, 1963"
+    },
+    {
+     "label": "Origin",
+     "value": "Queens, NY"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Credentials",
+     "value": "BA in English, Yale"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "641 Lexington Ave 15th Floor, New York, NY 10022"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Once upon a time, there was a revolution. That's the first line of this new book which I will not mention today. [Holds up copy of his book, Revolution: The Birth of the Greatest Nation in the History of the World.] And I will not ask you to pre-order this book today.\" (2:14:30)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:14:30",
+     "seconds": 8070,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=8070s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.themoviedb.org/person/1428427-eric-metaxas?language=en-US"
+    },
+    {
+     "label": "2",
+     "url": "https://www.independent.org/person/eric-j-metaxas/"
+    },
+    {
+     "label": "3",
+     "url": "https://ericmetaxas.com/about/"
+    },
+    {
+     "label": "4",
+     "url": "https://socratesinthecity.com/about/"
+    }
+   ],
+   "sheetRow": 44,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A44:J44"
+  },
+  {
+   "id": "sadie-robertson-huff",
+   "name": "Sadie Robertson Huff",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "117 Kings Ln, West Monroe, LA 71292",
+   "lat": 32.49675,
+   "lng": -92.15916,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Founder of LO Worship and Host of WHOA That's Good Podcast"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "June 11, 1997"
+    },
+    {
+     "label": "Origin",
+     "value": "Monroe, LA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Church of Christ"
+    },
+    {
+     "label": "Credentials",
+     "value": "Podcaster; educational details unavailable"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "117 Kings Ln, West Monroe, LA 71292"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"What an incredible opportunity it is to just have a day in our country dedicated to the Lord? How many of you are grateful for that?\" (1:33:40; proceeds to give a homily on King Josiah rediscovering the book of the Law)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "1:33:40",
+     "seconds": 5620,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=5620s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.imdb.com/name/nm5390436/bio/?ref_=nm_ov_bio_sm"
+    },
+    {
+     "label": "2",
+     "url": "https://store.liveoriginal.com/pages/contact"
+    },
+    {
+     "label": "3",
+     "url": "https://www.thegospelcoalition.org/article/9-things-you-should-know-about-duck-dynasty/"
+    }
+   ],
+   "sheetRow": 45,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A45:J45"
+  },
+  {
+   "id": "dr-alveda-c-king",
+   "name": "Dr. Alveda C. King",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "Atlanta, GA (residence)",
+   "lat": 33.75447,
+   "lng": -84.38982,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Niece of Rev. Dr. Martin Luther King, Jr, Founder of Speak for Life, American Activist, Author, and Foremr State Representative for the 28th District in the Georgia House of Representatives"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "January 22, 1951"
+    },
+    {
+     "label": "Origin",
+     "value": "Atlanta, GA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Christian"
+    },
+    {
+     "label": "Credentials",
+     "value": "\"Evangelist;\" PhD degree listed without field or awarding institution"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "Atlanta, GA (residence)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles of Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"I greet you today in the United States District of Christ. Greetings, greetings, greetings! Thank you President Trump for inviting us to pray, Hallelujah!\" (3:52:01)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:52:01",
+     "seconds": 13921,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=13921s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://blackwomensreligiousactivism.org/activists/alveda-king/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.priestsforlife.org/staff/alveda-king-biography.aspx"
+    },
+    {
+     "label": "3",
+     "url": "https://www.alvedaking.com/alveda-king"
+    }
+   ],
+   "sheetRow": 46,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A46:J46"
+  },
+  {
+   "id": "cissie-graham-lynch",
+   "name": "Cissie Graham Lynch",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "801 Bamboo Rd, Boone, NC 28607",
+   "lat": 36.18975,
+   "lng": -81.63043,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Author and ministry leader with Samaritan's Purse and the Billy Graham Evangelistic Association"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "March 27, 1986"
+    },
+    {
+     "label": "Origin",
+     "value": "Boone, NC"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Non-Denominational"
+    },
+    {
+     "label": "Credentials",
+     "value": "BS in Communication, Appalachian State University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "801 Bamboo Rd, Boone, NC 28607"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Our greatest strength has never been our military, our economy, or our innovation. The true source of our strength is found when we humble ourselves before God. And today, 250 years into this American story, the same call comes to us. The queston is not whether God will be faithful to America. He has. The question is, will we be faithful to him?\" (4:23:35)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "4:23:35",
+     "seconds": 15815,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=15815s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://static.billygraham.org/sites/media.billygraham.org/uploads/prod/2024/08/Cissie-Graham-Lynch-bio-2024.pdf"
+    },
+    {
+     "label": "2",
+     "url": "https://fconline.foundationcenter.org/fdo-grantmaker-profile/?key=SAMA022#contact"
+    }
+   ],
+   "sheetRow": 47,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A47:J47"
+  },
+  {
+   "id": "abigail-robertson",
+   "name": "Abigail Robertson",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "977 Centerville Tpke, Virginia Beach, VA 23463",
+   "lat": 36.8009,
+   "lng": -76.19094,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "Co-Host of the CBN Podcast \"Heaven Meets Earth\" and Producer of the documentary \"The Revival Generation\""
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "c. 1990"
+    },
+    {
+     "label": "Origin",
+     "value": "Unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic"
+    },
+    {
+     "label": "Credentials",
+     "value": "MA in Spiritual Formation, Regents University; BA in English & Media Studies, UVA"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "977 Centerville Tpke, Virginia Beach, VA 23463"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"I have my own experiences of God's supernatural power at work. On July 13th, 2024, I woke up with intense anxiety. All day, I sensed something bad was going to happen, and I prayed for divine protection. Suddenly, at 6 pm, I hit my knees and I cried out to God, saying, 'Lord, I don't know who needs prayer, but you have my full attention. Send a charge of your angels to protect them.' Eleven minutes later, President Trump was shot, his life spared by a sudden head tilt. I know I wasn't the only intercessor God served to pray, and praise the Lord we listened to the whisper of the Holy Spirit in our minds.\" (5:05:52)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:05:52",
+     "seconds": 18352,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=18352s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.linkedin.com/in/abigail-robertson-63b18060/"
+    },
+    {
+     "label": "2",
+     "url": "https://cbn.com/person/abigail-robertson"
+    },
+    {
+     "label": "3",
+     "url": "https://cbn.com/lp/visit-our-office-page"
+    }
+   ],
+   "sheetRow": 48,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A48:J48"
+  },
+  {
+   "id": "london-smith",
+   "name": "London Smith",
+   "category": "authors-media-and-witnesses",
+   "color": "#FBC02D",
+   "address": "Dallas, TX (residence)",
+   "lat": 32.77627,
+   "lng": -96.79686,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Description",
+     "value": "[not provided]"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "c. 2006"
+    },
+    {
+     "label": "Origin",
+     "value": "Unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Credentials",
+     "value": "BS in Early Childhood education (pursuing)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "Dallas, TX (residence)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"It is hard for me to understand why my life was spared that night while so many others whom I love were not. That is still something I wrestle with. But even in that grief, I get to hold onto the hope and the promise of the Gospel of Jesus Christ. Because I know this: there is still a God of love and miracles in our midst. If you begin to listen, to watch, and to pursue a relationship with him, I am sure you will see it.\" (5:11:08)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:11:08",
+     "seconds": 18668,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=18668s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.dbu.edu/news/2025/11/london-smith-camp-mystic.html"
+    }
+   ],
+   "sheetRow": 49,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A49:J49"
+  },
+  {
+   "id": "chris-tomlin",
+   "name": "Chris Tomlin",
+   "category": "musical-and-ceremonial",
+   "color": "#9C27B0",
+   "address": "1234 Martin St Ste 300, Nashville, TN 37203 (label)",
+   "lat": 36.14124,
+   "lng": -86.76932,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Title",
+     "value": "Grammy-winning American contemporary Christian Artist and Worship Leader"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "May 4, 1972"
+    },
+    {
+     "label": "Origin",
+     "value": "Grand Saline, TX"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Credentials",
+     "value": "Bachelor's (type unknown) in Psychology, Texas A&M"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1234 Martin St Ste 300, Nashville, TN 37203 (label)"
+    },
+    {
+     "label": "Pillar",
+     "value": "post-event concert"
+    },
+    {
+     "label": "Quote",
+     "value": "n/a"
+    }
+   ],
+   "timestamps": [],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://web.archive.org/web/20160304064234/http://ht.salemweb.net/ccm/ccmmagazine/pdf/200105.pdf"
+    },
+    {
+     "label": "2",
+     "url": "https://www.txamfoundation.com/News/Singing-Praises.aspx"
+    },
+    {
+     "label": "3",
+     "url": "https://www.capitolcmgpublishing.com/contact/"
+    },
+    {
+     "label": "4",
+     "url": "https://baptistnews.com/article/at-rededicate-250-chris-tomlin-emerges-as-worship-warrior/"
+    }
+   ],
+   "sheetRow": 53,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A53:J53"
+  },
+  {
+   "id": "blessing-offor",
+   "name": "Blessing Offor",
+   "category": "musical-and-ceremonial",
+   "color": "#9C27B0",
+   "address": "1234 Martin St Ste 300, Nashville, TN 37203 (label)",
+   "lat": 36.14124,
+   "lng": -86.76932,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Title",
+     "value": "Nigerian-born American gospel and contemporary Christian music singer and songwriter"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "September 5, 1989"
+    },
+    {
+     "label": "Origin",
+     "value": "Nigeria"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Christian"
+    },
+    {
+     "label": "Credentials",
+     "value": "Degree unknown, Belmont University"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1234 Martin St Ste 300, Nashville, TN 37203 (label)"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    },
+    {
+     "label": "Quote",
+     "value": "[piano/vocal performance] (7:10:55)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "7:10:55",
+     "seconds": 25855,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=25855s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.famousbirthdays.com/people/blessing-offor.html"
+    },
+    {
+     "label": "2",
+     "url": "https://www.christianpost.com/news/blind-musician-blessing-offor-says-hes-living-the-dream.html"
+    },
+    {
+     "label": "3",
+     "url": "https://www.capitolcmgpublishing.com/contact/"
+    }
+   ],
+   "sheetRow": 54,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A54:J54"
+  },
+  {
+   "id": "aodhan-king",
+   "name": "Aodhán King",
+   "category": "musical-and-ceremonial",
+   "color": "#9C27B0",
+   "address": "1234 Martin St Ste 300, Nashville, TN 37203 (label; based out of Los Angeles, CA)",
+   "lat": 36.14124,
+   "lng": -86.76932,
+   "precision": "street",
+   "fields": [
+    {
+     "label": "Title",
+     "value": "Worship Leader, Songwriter, and Founding Member of the Grammy-nominated Christian music group Hillsong Young & Free"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "December 25, 1992"
+    },
+    {
+     "label": "Origin",
+     "value": "Sydney, Australia"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Charismatic (Hillsong)"
+    },
+    {
+     "label": "Credentials",
+     "value": "Details unavailable"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1234 Martin St Ste 300, Nashville, TN 37203 (label; based out of Los Angeles, CA)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "\"I know it's hot outside, but I want to see you move a little bit today. Is that okay? [pause] Amen.\" (5:35:32)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "5:35:32",
+     "seconds": 20132,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=20132s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.capitolcmglabelgroup.com/artist/aodhan-king/"
+    },
+    {
+     "label": "2",
+     "url": "https://hillsong.com/contributors/contributor/aodhan-king/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.capitolcmgpublishing.com/contact/"
+    }
+   ],
+   "sheetRow": 55,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A55:J55"
+  },
+  {
+   "id": "laura-osnes",
+   "name": "Laura Osnes",
+   "category": "musical-and-ceremonial",
+   "color": "#9C27B0",
+   "address": "Franklin, TN (residence)",
+   "lat": 35.92521,
+   "lng": -86.86894,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Title",
+     "value": "\"Two-time Tony Award Nominee, Actress, and Singer\" [cited with Joint Armed Forces Color Guard]"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "November 19, 1985"
+    },
+    {
+     "label": "Origin",
+     "value": "Burnsville, MN"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Christian"
+    },
+    {
+     "label": "Credentials",
+     "value": "Two Tony nominations; dropped out of University of Wisconsin-Stevens Point"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "Franklin, TN (residence)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "[national anthem] (2:26:34)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:26:34",
+     "seconds": 8794,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=8794s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.imdb.com/name/nm2549143/bio/?ref_=nm_ov_bio_sm"
+    },
+    {
+     "label": "2",
+     "url": "https://lauraosnes.com/about/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.deseret.com/2015/8/26/20570984/broadway-s-cinderella-talks-about-love-for-husband-appreciation-for-christian-faith/"
+    },
+    {
+     "label": "4",
+     "url": "https://performerstuff.com/mgs/6-questions-with-kenny/"
+    },
+    {
+     "label": "5",
+     "url": "https://www.instagram.com/p/Ckg-Qq-PXKD/"
+    }
+   ],
+   "sheetRow": 56,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A56:J56"
+  },
+  {
+   "id": "smsgt-adam-tianello",
+   "name": "SMSgt Adam Tianello",
+   "category": "musical-and-ceremonial",
+   "color": "#9C27B0",
+   "address": "256 McGuire Ave, Washington, DC 20032",
+   "lat": 38.83035,
+   "lng": -77.01867,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Title",
+     "value": "[cited with United States Air Force Band]"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "1983"
+    },
+    {
+     "label": "Origin",
+     "value": "Rochester, NY"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Unknown"
+    },
+    {
+     "label": "Credentials",
+     "value": "Senior Master Sergeant, USAF; MBA, Argosy University; BM, SUNY Geneseo"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "256 McGuire Ave, Washington, DC 20032"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles in Our Midst"
+    },
+    {
+     "label": "Quote",
+     "value": "[plays \"Amazing Grace\" on the bagpipes] (4:10:43)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "4:10:43",
+     "seconds": 15043,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=15043s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.music.af.mil/Home/Biographies/Display/Article/1308209/adam-tianello/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.music.af.mil/Bands/The-United-States-Air-Force-Band/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.jbab.jb.mil/About/Visitors-Base-Access/"
+    }
+   ],
+   "sheetRow": 57,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A57:J57"
+  },
+  {
+   "id": "dan-taylor",
+   "name": "Dan Taylor",
+   "category": "musical-and-ceremonial",
+   "color": "#9C27B0",
+   "address": "New York, NY",
+   "lat": 40.71273,
+   "lng": -74.00602,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Title",
+     "value": "Announcer"
+    },
+    {
+     "label": "Birthday or Year",
+     "value": "unknown"
+    },
+    {
+     "label": "Origin",
+     "value": "unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "unknown"
+    },
+    {
+     "label": "Credentials",
+     "value": "40 years announcing WCBS-FM"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "New York, NY"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    },
+    {
+     "label": "Quote",
+     "value": "\"Normally, I am heard backstage introducing the many stellar guests like you have seen today in Washington. But I've been asked to step out from behind the curtain, so to speak, to read the official original proclamation issued by the Continental Congress. And it was drafted by New Jersey delegate William Livingston all those years ago. And I'm going to read it in the language style of the period. In times of impending calamity and distress...\"(2:09:49)"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:09:49",
+     "seconds": 7789,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=7789s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://x.com/dantaylor"
+    },
+    {
+     "label": "2",
+     "url": "https://www.insideradio.com/free/dan-taylor-out-at-wcbs-fm-amid-misconduct-investigation/article_0eb6cc72-a28c-11e9-9b27-679ef1d3fe1f.html"
+    }
+   ],
+   "sheetRow": 58,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A58:J58"
+  },
+  {
+   "id": "us-military-chaplain-corps",
+   "name": "U.S. Military Chaplain Corps",
+   "category": "groups",
+   "color": "#097138",
+   "address": "1400 Defense Pentagon, Washington, DC 20301",
+   "lat": 38.87089,
+   "lng": -77.0547,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "July 29, 1775 (Army); November 28, 1775 (Navy); Philadelphia, PA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Multifaith"
+    },
+    {
+     "label": "Director",
+     "value": "Vacant (Army); Rear Adm. Casey Cash (Navy)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1400 Defense Pentagon, Washington, DC 20301"
+    },
+    {
+     "label": "Notes",
+     "value": "(06:54:09) Participating Chaplains Daniel Mode (Army), Henry Susan (Navy) Tim Reed (Pentagon)"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "06:54:09",
+     "seconds": 24849,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=24849s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.war.gov/News/News-Stories/Article/Article/4257811/army-chaplains-mark-250-years-of-ministering-to-soldiers/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.navy.mil/Portals/1/chaplain/Navy%20Chaplain%20Corps%20250.pdf?ver=iD0AhHXraGTIawJqathyVg%3D%3D"
+    }
+   ],
+   "sheetRow": 63,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A63:H63"
+  },
+  {
+   "id": "joint-armed-forces-color-guard",
+   "name": "Joint Armed Forces Color Guard",
+   "category": "groups",
+   "color": "#097138",
+   "address": "Washington, DC (local servicemembers)",
+   "lat": 38.8951,
+   "lng": -77.03638,
+   "precision": "city",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "n/a; Composite ceremonial military formation"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "n/a"
+    },
+    {
+     "label": "Director",
+     "value": "n/a"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "Washington, DC (local servicemembers)"
+    },
+    {
+     "label": "Notes",
+     "value": "(2:26:13); Paired with Laura Osnes"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:26:13",
+     "seconds": 8773,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=8773s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://thedrillmaster.org/2026/07/15/the-why-of-the-color-guard-the-joint-civic-armed-forces-color-guard/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.dvidshub.net/image/9689441/joint-armed-forces-color-guard-supports-freedom-250-event"
+    }
+   ],
+   "sheetRow": 64,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A64:H64"
+  },
+  {
+   "id": "liberty-worship-collective",
+   "name": "Liberty Worship Collective",
+   "category": "groups",
+   "color": "#097138",
+   "address": "1971 University Blvd, Lynchburg, VA 24515",
+   "lat": 37.35395,
+   "lng": -79.15315,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "2014; Lynchburg, VA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Director",
+     "value": "Kevin Huguley"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1971 University Blvd, Lynchburg, VA 24515"
+    },
+    {
+     "label": "Notes",
+     "value": "(2:48:24); listed with Liberty University Praise"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:48:24",
+     "seconds": 10104,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=10104s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.liberty.edu/worshipcollective/about/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.liberty.edu/journal/article/music-mentor/"
+    }
+   ],
+   "sheetRow": 65,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A65:H65"
+  },
+  {
+   "id": "liberty-university-praise",
+   "name": "Liberty University Praise",
+   "category": "groups",
+   "color": "#097138",
+   "address": "1971 University Blvd, Lynchburg, VA 24515",
+   "lat": 37.35395,
+   "lng": -79.15315,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Director",
+     "value": "Patrick Shorts (Assistant Director; no others named)"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1971 University Blvd, Lynchburg, VA 24515"
+    },
+    {
+     "label": "Notes",
+     "value": "(2:48:24); listed with Liberty Worship Collective"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:48:24",
+     "seconds": 10104,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=10104s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.liberty.edu/music/ensembles/lu-praise/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.liberty.edu/music/faculty/"
+    }
+   ],
+   "sheetRow": 66,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A66:H66"
+  },
+  {
+   "id": "the-grand-canyon-university-canyon-choral-society",
+   "name": "The Grand Canyon University Canyon Choral Society",
+   "category": "groups",
+   "color": "#097138",
+   "address": "3300 W Camelback Rd, Phoenix, AZ 85017",
+   "lat": 33.51015,
+   "lng": -112.12892,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Director",
+     "value": "Dr. Juan Hernandez"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "3300 W Camelback Rd, Phoenix, AZ 85017"
+    },
+    {
+     "label": "Notes",
+     "value": "(2:32:44)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:32:44",
+     "seconds": 9164,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=9164s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.instagram.com/p/B26tbSdgk9G/?img_index=1"
+    },
+    {
+     "label": "2",
+     "url": "https://news.gcu.edu/gcu-news/make-a-joyful-noise-with-canyon-choral-society/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.gcu.edu/about/locations/main-campus"
+    }
+   ],
+   "sheetRow": 67,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A67:H67"
+  },
+  {
+   "id": "the-hillsdale-college-choir",
+   "name": "The Hillsdale College Choir",
+   "category": "groups",
+   "color": "#097138",
+   "address": "33 E College St, Hillsdale, MI 49242",
+   "lat": 41.9315,
+   "lng": -84.63501,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "unknown"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "Evangelical"
+    },
+    {
+     "label": "Director",
+     "value": "James Holleman"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "33 E College St, Hillsdale, MI 49242"
+    },
+    {
+     "label": "Notes",
+     "value": "(3:07:49)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:07:49",
+     "seconds": 11269,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=11269s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.hillsdale.edu/campus-life/clubs-intramurals/performing-ensembles/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.hillsdale.edu/about/contact-us/"
+    },
+    {
+     "label": "3",
+     "url": "https://hillsdalecollegian.com/2026/04/the-end-of-an-era-holleman-to-retire/"
+    }
+   ],
+   "sheetRow": 68,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A68:H68"
+  },
+  {
+   "id": "the-presidents-own-united-states-marine-band",
+   "name": "\"The President's Own\" United States Marine Band",
+   "category": "groups",
+   "color": "#097138",
+   "address": "1053 7th St SE, Washington, DC 20003",
+   "lat": 38.87795,
+   "lng": -76.99629,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "July 11, 1798; Philadelphia, PA"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "n/a"
+    },
+    {
+     "label": "Director",
+     "value": "LtCol Ryan Nowlin"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1053 7th St SE, Washington, DC 20003"
+    },
+    {
+     "label": "Notes",
+     "value": "(3:29:19)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made US"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "3:29:19",
+     "seconds": 12559,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=12559s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.marineband.marines.mil/About/Our-History/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.marineband.marines.mil/About/Members/Article/2599889/lieutenant-colonel-ryan-nowlin/"
+    },
+    {
+     "label": "3",
+     "url": "https://www.marineband.marines.mil/Contact-Us/Directions/"
+    }
+   ],
+   "sheetRow": 69,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A69:H69"
+  },
+  {
+   "id": "the-united-states-navy-band",
+   "name": "The United States Navy Band",
+   "category": "groups",
+   "color": "#097138",
+   "address": "1411 Parsons Ave SE, Washington Navy Yard, DC 20374",
+   "lat": 38.87343,
+   "lng": -76.99415,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "1925; Annapolis, MD (approx.)"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "n/a"
+    },
+    {
+     "label": "Director",
+     "value": "Capt Robert Coats"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "1411 Parsons Ave SE, Washington Navy Yard, DC 20374"
+    },
+    {
+     "label": "Notes",
+     "value": "(6:58:32)"
+    },
+    {
+     "label": "Pillar",
+     "value": "A New Birth of Faith and Freedom"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "6:58:32",
+     "seconds": 25112,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=25112s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.navyband.navy.mil/about/history"
+    },
+    {
+     "label": "2",
+     "url": "https://www.navyband.navy.mil/about/roster"
+    }
+   ],
+   "sheetRow": 70,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A70:H70"
+  },
+  {
+   "id": "fanfare-trumpets-of-the-united-states-armed-forces",
+   "name": "Fanfare Trumpets of the United States Armed Forces",
+   "category": "groups",
+   "color": "#097138",
+   "address": "256 McGuire Ave, Washington, DC 20032",
+   "lat": 38.83035,
+   "lng": -77.01867,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "Actually USAF Band Ceremonial Brass; 1964; Washington, DC"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "n/a"
+    },
+    {
+     "label": "Director",
+     "value": "SMSgt Daniel Valadie"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "256 McGuire Ave, Washington, DC 20032"
+    },
+    {
+     "label": "Notes",
+     "value": "(2:06:40)"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:06:40",
+     "seconds": 7600,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=7600s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.music.af.mil/USAFBand/About-Us/Ensembles/Ceremonial-Brass/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.jbab.jb.mil/About/Visitors-Base-Access/"
+    }
+   ],
+   "sheetRow": 71,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A71:H71"
+  },
+  {
+   "id": "the-united-states-air-force-band",
+   "name": "The United States Air Force Band",
+   "category": "groups",
+   "color": "#097138",
+   "address": "256 McGuire Ave, Washington, DC 20032",
+   "lat": 38.83035,
+   "lng": -77.01867,
+   "precision": "address",
+   "fields": [
+    {
+     "label": "Date and place of founding",
+     "value": "October 1, 1941 (as \"Official Band of Army Air Forces\"); Washington, DC"
+    },
+    {
+     "label": "Faith Tradition",
+     "value": "n/a"
+    },
+    {
+     "label": "Director",
+     "value": "Col Don Schofield"
+    },
+    {
+     "label": "Professional address or town of residence",
+     "value": "256 McGuire Ave, Washington, DC 20032"
+    },
+    {
+     "label": "Notes",
+     "value": "(2:06:15) paired with SMSgt Adam Tianello"
+    },
+    {
+     "label": "Pillar",
+     "value": "The Miracles that Made Us"
+    }
+   ],
+   "timestamps": [
+    {
+     "label": "2:06:15",
+     "seconds": 7575,
+     "url": "https://www.youtube.com/watch?v=tkPG15hmd4I&t=7575s"
+    }
+   ],
+   "sources": [
+    {
+     "label": "1",
+     "url": "https://www.music.af.mil/USAFBand/About-Us/"
+    },
+    {
+     "label": "2",
+     "url": "https://www.jbab.jb.mil/About/Visitors-Base-Access/"
+    }
+   ],
+   "sheetRow": 72,
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/1cwuV-dWkHsnetEerGuUDdu8VTqS-yqGfCEoI08qASXA/edit#gid=0&range=A72:H72"
+  }
+ ]
+}
